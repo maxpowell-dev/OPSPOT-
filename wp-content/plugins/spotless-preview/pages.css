@@ -1,0 +1,33 @@
+#links a[aria-current]{background:none;box-shadow:inset 0 -2px var(--red);color:var(--red)}
+footer{flex-wrap:wrap;gap:5px 18px}
+.mast{display:grid;grid-template-columns:3fr 2fr;align-items:center;background:var(--paper)}
+.mast div{padding:4vw var(--pad)}
+.mast img{width:100%;height:clamp(215px,26vw,370px);object-fit:cover}
+.mast h1,.bold .mast h1{font:normal clamp(42px,6vw,98px)/1 var(--font);margin:20px 0;letter-spacing:-.045em;color:var(--ink)}
+.bold .mast{background:var(--ink);color:white}
+.bold .mast h1{font-weight:800;color:white}
+.bold .mast small{color:var(--gold)}
+.copy,.follow{width:min(86%,810px);margin:50px auto;overflow-wrap:anywhere}
+.copy :is(h1,h2,h3,h4){font:normal clamp(25px,3vw,37px)/1.25 var(--font);margin:1.4em 0 .4em;letter-spacing:-.02em}
+.bold .copy :is(h1,h2,h3,h4){font-weight:700;color:var(--ink)}
+.copy :is(p,li){font:18px/1.7 Arial,sans-serif;margin:0 0 1em}
+.copy a{display:inline;color:var(--red);text-decoration:underline}
+.copy img{max-width:100%;height:auto}
+.copy form{display:block;background:var(--paper);padding:24px}
+.copy form label{display:block;margin-top:16px}
+.copy form :is(input,textarea){display:block;width:100%;background:white}
+.copy form .fusion-form-response,.copy .fusion-alert{display:none}
+@media(max-width:680px){.mast{grid-template-columns:1fr}.mast div{padding-block:36px}.mast img{height:185px}.copy{margin:32px auto}.copy p{font-size:17px}footer span{width:100%}}
+@media(max-width:520px){
+ header .cta{font-size:13px;padding-inline:10px}
+ #menu{font-size:14px;padding-inline:2px}
+ .actions{flex-wrap:wrap}
+ .intro,.scene,.mast>*,.copy form{min-width:0}
+ .copy :is(input,textarea,select),form :is(input,textarea,select){max-width:100%;min-width:0}
+}
+.broom-frame{overflow:hidden;display:block;position:relative;border-radius:7px;aspect-ratio:1.65}
+.mast .broom-frame{aspect-ratio:auto;height:clamp(215px,26vw,370px);border-radius:0}
+.grid .broom-frame img,.mast .broom-frame img{position:absolute;right:0;bottom:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:68% 90%;transform:scale(1.85);transform-origin:94% 93%;border-radius:0}
+@media(max-width:680px){.mast .broom-frame{height:185px}}
+body.new header img{width:clamp(128px,13vw,158px);height:auto}
+@media(max-width:850px){body.new header img{width:clamp(90px,28vw,122px)}}
